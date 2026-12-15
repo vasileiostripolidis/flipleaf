@@ -110,6 +110,13 @@ AES-256 encryption with permissions, true redaction that removes the content its
 ## Architecture
 
 <picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/flow-en-dark.svg">
+  <img src="./.github/assets/flow-en-light.svg" width="100%" alt="Animation: a PDF travels through Flipleaf in eight steps (open, allow-list, parse, render, search, edit, redact, save) while the network counter stays at 0 B">
+</picture>
+
+<br>
+
+<picture>
   <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/architecture-dark.png">
   <img src="./.github/assets/architecture-light.png" width="100%" alt="Architecture: web core (app.js, PDF.js, PDFium WASM, tools) talks over IPC to the Rust shell, which only touches allow-listed files">
 </picture>
@@ -240,6 +247,11 @@ License: [All rights reserved](LICENSE) · End-user terms: [EULA.md](legal/EULA.
 ## 🇬🇷 Ελληνικά
 
 **Flipleaf**: ελαφρύ πρόγραμμα ανάγνωσης και επεξεργασίας PDF για Windows, macOS, Linux και web. Λειτουργεί εντελώς offline, χωρίς λογαριασμό και χωρίς τηλεμετρία.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/flow-el-dark.svg">
+  <img src="./.github/assets/flow-el-light.svg" width="100%" alt="Κινούμενη εικόνα: ένα PDF περνά από οκτώ βήματα μέσα στο Flipleaf (άνοιγμα, allow-list, ανάλυση, απόδοση, αναζήτηση, επεξεργασία, redaction, αποθήκευση), ενώ ο μετρητής δικτύου μένει στο 0 B">
+</picture>
 
 - **Λήψη:** [Releases](https://github.com/vasileiostripolidis/flipleaf/releases/latest) → `…Windows.exe`, `…macOS.dmg` ή `…Linux.AppImage` · ή [έκδοση web](https://vasileiostripolidis.github.io/flipleaf/)
 - **Πρώτη εκκίνηση:** Windows → *Περισσότερες πληροφορίες → Εκτέλεση οπωσδήποτε* · Mac → δεξί κλικ → *Άνοιγμα*

@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 560" width="1200" height="560" role="img" aria-label="How a PDF moves through Flipleaf">
+<style>
+text{font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Inter,Helvetica,Arial,sans-serif;fill:#0c1410}
+.m{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace}
+.mut{fill:#55635b}
+.a{animation-duration:18s;animation-iteration-count:infinite;animation-timing-function:ease}
+.step{opacity:0}
+@media (prefers-reduced-motion:reduce){.a{animation:none}.s0{opacity:1}}
+
+@keyframes v0{0%{opacity:0}0.6%{opacity:1}11.70%{opacity:1}12.50%,100%{opacity:0}}.s0{animation-name:v0}
+@keyframes l0{0%{opacity:0}0.9%{opacity:1}97%{opacity:1}100%{opacity:0}}.n0{animation-name:l0;opacity:0}
+@keyframes v1{0%,12.50%{opacity:0}13.30%{opacity:1}24.20%{opacity:1}25.00%,100%{opacity:0}}.s1{animation-name:v1}
+@keyframes l1{0%,12.50%{opacity:0}13.40%{opacity:1}97%{opacity:1}100%{opacity:0}}.n1{animation-name:l1;opacity:0}
+@keyframes v2{0%,25.00%{opacity:0}25.80%{opacity:1}36.70%{opacity:1}37.50%,100%{opacity:0}}.s2{animation-name:v2}
+@keyframes l2{0%,25.00%{opacity:0}25.90%{opacity:1}97%{opacity:1}100%{opacity:0}}.n2{animation-name:l2;opacity:0}
+@keyframes v3{0%,37.50%{opacity:0}38.30%{opacity:1}49.20%{opacity:1}50.00%,100%{opacity:0}}.s3{animation-name:v3}
+@keyframes l3{0%,37.50%{opacity:0}38.40%{opacity:1}97%{opacity:1}100%{opacity:0}}.n3{animation-name:l3;opacity:0}
+@keyframes v4{0%,50.00%{opacity:0}50.80%{opacity:1}61.70%{opacity:1}62.50%,100%{opacity:0}}.s4{animation-name:v4}
+@keyframes l4{0%,50.00%{opacity:0}50.90%{opacity:1}97%{opacity:1}100%{opacity:0}}.n4{animation-name:l4;opacity:0}
+@keyframes v5{0%,62.50%{opacity:0}63.30%{opacity:1}74.20%{opacity:1}75.00%,100%{opacity:0}}.s5{animation-name:v5}
+@keyframes l5{0%,62.50%{opacity:0}63.40%{opacity:1}97%{opacity:1}100%{opacity:0}}.n5{animation-name:l5;opacity:0}
+@keyframes v6{0%,75.00%{opacity:0}75.80%{opacity:1}86.70%{opacity:1}87.50%,100%{opacity:0}}.s6{animation-name:v6}
+@keyframes l6{0%,75.00%{opacity:0}75.90%{opacity:1}97%{opacity:1}100%{opacity:0}}.n6{animation-name:l6;opacity:0}
+@keyframes v7{0%,87.50%{opacity:0}88.30%{opacity:1}99.20%{opacity:1}100.00%,100%{opacity:0}}.s7{animation-name:v7}
+@keyframes l7{0%,87.50%{opacity:0}88.40%{opacity:1}97%{opacity:1}100%{opacity:0}}.n7{animation-name:l7;opacity:0}
+@keyframes pk{0.00%{transform:translateX(0.0px);opacity:1}10.30%{transform:translateX(0.0px);opacity:1}12.51%{transform:translateX(142.9px);opacity:1}22.80%{transform:translateX(142.9px);opacity:1}25.01%{transform:translateX(285.7px);opacity:1}35.30%{transform:translateX(285.7px);opacity:1}37.51%{transform:translateX(428.6px);opacity:1}47.80%{transform:translateX(428.6px);opacity:1}50.01%{transform:translateX(571.4px);opacity:1}60.30%{transform:translateX(571.4px);opacity:1}62.51%{transform:translateX(714.3px);opacity:1}72.80%{transform:translateX(714.3px);opacity:1}75.01%{transform:translateX(857.1px);opacity:1}85.30%{transform:translateX(857.1px);opacity:1}87.51%{transform:translateX(1000.0px);opacity:1}97%{transform:translateX(1000.0px);opacity:1}98.5%,100%{transform:translateX(1000.0px);opacity:0}}.pk{animation-name:pk}
+@keyframes pr{0.00%{transform:scaleX(0.0001)}10.30%{transform:scaleX(0.0001)}12.51%{transform:scaleX(0.1429)}22.80%{transform:scaleX(0.1429)}25.01%{transform:scaleX(0.2857)}35.30%{transform:scaleX(0.2857)}37.51%{transform:scaleX(0.4286)}47.80%{transform:scaleX(0.4286)}50.01%{transform:scaleX(0.5714)}60.30%{transform:scaleX(0.5714)}62.51%{transform:scaleX(0.7143)}72.80%{transform:scaleX(0.7143)}75.01%{transform:scaleX(0.8571)}85.30%{transform:scaleX(0.8571)}87.51%{transform:scaleX(1.0000)}97%{transform:scaleX(1);opacity:1}100%{transform:scaleX(1);opacity:0}}.pr{animation-name:pr;transform-box:fill-box;transform-origin:left center}
+@keyframes rb{0%,77.00%{transform:scaleX(0)}80.00%,100%{transform:scaleX(1)}}.rb{animation-name:rb;transform-box:fill-box;transform-origin:left center}
+@keyframes y5{0%,65.50%{opacity:1}66.50%,100%{opacity:0}}@keyframes y6{0%,67.00%{opacity:0}68.00%,100%{opacity:1}}.y5{animation-name:y5}.y6{animation-name:y6;opacity:0}
+@keyframes hl{0%,53.50%{opacity:0}54.50%,100%{opacity:1}}.hl{animation-name:hl;opacity:0}
+@keyframes sc{0%,38.00%{transform:translateY(0)}49.00%,100%{transform:translateY(-120px)}}.sc{animation-name:sc}
+@keyframes sh{0%,17.50%{transform:translateX(0)}17.90%{transform:translateX(-6px)}18.30%{transform:translateX(6px)}18.70%,100%{transform:translateX(0)}}.sh{animation-name:sh}</style>
+<defs><radialGradient id="gl" cx="12%" cy="0%" r="75%"><stop offset="0" stop-color="#cdeedb"/><stop offset="1" stop-color="#f4f7f5"/></radialGradient><filter id="bl" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="6"/></filter><clipPath id="cp"><rect x="0" y="0" width="1200" height="560" rx="20"/></clipPath></defs>
+<g clip-path="url(#cp)"><rect width="1200" height="560" fill="url(#gl)"/>
+<g transform="translate(48,40)"><rect width="44" height="44" rx="11" fill="#0f1a14"/><rect x=".5" y=".5" width="43" height="43" rx="10.5" fill="none" stroke="#2bb85f" stroke-opacity=".45"/><path d="M13 31C13 19 20.5 12 32.5 12c0 12-7.5 19-19.5 19z" fill="#6ae0a2"/><path d="M13 31L26 18" stroke="#0f1a14" stroke-width="2" stroke-linecap="round"/></g>
+<text x="108" y="62" font-size="27" font-weight="800">How a PDF moves through Flipleaf</text>
+<text x="108" y="88" font-size="16" class="mut">Rust shell · PDF.js · PDFium in WebAssembly — and not one byte on the network</text>
+<g transform="translate(1152,52)"><rect x="-176" y="-22" width="176" height="40" rx="20" fill="#ffffff" stroke="#d9e4dd"/><circle cx="-156" cy="-2" r="5" fill="#2bb85f"/><text x="-142" y="4" font-size="15" class="mut">Network</text><text x="-18" y="4" font-size="17" font-weight="800" text-anchor="end" fill="#178a45" style="fill:#178a45">0 B</text></g>
+<g transform="translate(1152,100)"><text x="-18" y="0" font-size="14" text-anchor="end" class="mut">Read</text>
+<text class="a step s0" x="-18" y="22" font-size="16" font-weight="700" text-anchor="end">0 KB</text>
+<text class="a step s1" x="-18" y="22" font-size="16" font-weight="700" text-anchor="end">180 KB</text>
+<text class="a step s2" x="-18" y="22" font-size="16" font-weight="700" text-anchor="end">2.4 MB</text>
+<text class="a step s3" x="-18" y="22" font-size="16" font-weight="700" text-anchor="end">2.4 MB</text>
+<text class="a step s4" x="-18" y="22" font-size="16" font-weight="700" text-anchor="end">2.4 MB</text>
+<text class="a step s5" x="-18" y="22" font-size="16" font-weight="700" text-anchor="end">2.4 MB</text>
+<text class="a step s6" x="-18" y="22" font-size="16" font-weight="700" text-anchor="end">2.4 MB</text>
+<text class="a step s7" x="-18" y="22" font-size="16" font-weight="700" text-anchor="end">2.4 MB</text>
+</g>
+<line x1="100.0" y1="205" x2="1100.0" y2="205" stroke="#d9e4dd" stroke-width="4" stroke-linecap="round"/>
+<line class="a pr" x1="100.0" y1="205" x2="1100.0" y2="205" stroke="#2bb85f" stroke-width="4" stroke-linecap="round"/>
+<circle cx="100.0" cy="205" r="19" fill="#ffffff" stroke="#d9e4dd" stroke-width="2"/>
+<g class="a n0"><circle cx="100.0" cy="205" r="19" fill="#2bb85f"/></g>
+<text x="100.0" y="211" font-size="15" font-weight="800" text-anchor="middle" style="mix-blend-mode:normal">1</text>
+<text x="100.0" y="249" font-size="14" text-anchor="middle" class="mut">Open</text>
+<circle cx="242.9" cy="205" r="19" fill="#ffffff" stroke="#d9e4dd" stroke-width="2"/>
+<g class="a n1"><circle cx="242.9" cy="205" r="19" fill="#2bb85f"/></g>
+<text x="242.9" y="211" font-size="15" font-weight="800" text-anchor="middle" style="mix-blend-mode:normal">2</text>
+<text x="242.9" y="249" font-size="14" text-anchor="middle" class="mut">Allow-list</text>
+<circle cx="385.7" cy="205" r="19" fill="#ffffff" stroke="#d9e4dd" stroke-width="2"/>
+<g class="a n2"><circle cx="385.7" cy="205" r="19" fill="#2bb85f"/></g>
+<text x="385.7" y="211" font-size="15" font-weight="800" text-anchor="middle" style="mix-blend-mode:normal">3</text>
+<text x="385.7" y="249" font-size="14" text-anchor="middle" class="mut">Parse</text>
+<circle cx="528.6" cy="205" r="19" fill="#ffffff" stroke="#d9e4dd" stroke-width="2"/>
+<g class="a n3"><circle cx="528.6" cy="205" r="19" fill="#2bb85f"/></g>
+<text x="528.6" y="211" font-size="15" font-weight="800" text-anchor="middle" style="mix-blend-mode:normal">4</text>
+<text x="528.6" y="249" font-size="14" text-anchor="middle" class="mut">Render</text>
+<circle cx="671.4" cy="205" r="19" fill="#ffffff" stroke="#d9e4dd" stroke-width="2"/>
+<g class="a n4"><circle cx="671.4" cy="205" r="19" fill="#2bb85f"/></g>
+<text x="671.4" y="211" font-size="15" font-weight="800" text-anchor="middle" style="mix-blend-mode:normal">5</text>
+<text x="671.4" y="249" font-size="14" text-anchor="middle" class="mut">Search</text>
+<circle cx="814.3" cy="205" r="19" fill="#ffffff" stroke="#d9e4dd" stroke-width="2"/>
+<g class="a n5"><circle cx="814.3" cy="205" r="19" fill="#2bb85f"/></g>
+<text x="814.3" y="211" font-size="15" font-weight="800" text-anchor="middle" style="mix-blend-mode:normal">6</text>
+<text x="814.3" y="249" font-size="14" text-anchor="middle" class="mut">Edit</text>
+<circle cx="957.1" cy="205" r="19" fill="#ffffff" stroke="#d9e4dd" stroke-width="2"/>
+<g class="a n6"><circle cx="957.1" cy="205" r="19" fill="#2bb85f"/></g>
+<text x="957.1" y="211" font-size="15" font-weight="800" text-anchor="middle" style="mix-blend-mode:normal">7</text>
+<text x="957.1" y="249" font-size="14" text-anchor="middle" class="mut">Redact</text>
+<circle cx="1100.0" cy="205" r="19" fill="#ffffff" stroke="#d9e4dd" stroke-width="2"/>
+<g class="a n7"><circle cx="1100.0" cy="205" r="19" fill="#2bb85f"/></g>
+<text x="1100.0" y="211" font-size="15" font-weight="800" text-anchor="middle" style="mix-blend-mode:normal">8</text>
+<text x="1100.0" y="249" font-size="14" text-anchor="middle" class="mut">Save</text>
+<g class="a pk"><g transform="translate(85.0,131)"><rect x="-4" y="-2" width="38" height="46" rx="6" fill="#2bb85f" opacity=".55" filter="url(#bl)"/><path d="M0 0h22l8 8v34H0z" fill="#ffffff" stroke="#2bb85f" stroke-width="2"/><path d="M22 0v8h8" fill="none" stroke="#2bb85f" stroke-width="2"/><rect x="5" y="15" width="18" height="3" rx="1.5" fill="#2bb85f"/><rect x="5" y="22" width="14" height="3" rx="1.5" fill="#9fb3a8"/><rect x="5" y="29" width="17" height="3" rx="1.5" fill="#9fb3a8"/><path d="M15 44v10" stroke="#2bb85f" stroke-width="2" stroke-dasharray="2 3"/></g></g>
+<rect x="48" y="298" width="1104" height="222" rx="16" fill="#ffffff" stroke="#d9e4dd"/>
+<rect x="772" y="320" width="356" height="178" rx="12" fill="#e9f1ec"/>
+<g class="a step s0">
+<text x="80" y="344" font-size="14" font-weight="700" style="fill:#178a45">Step 1 / 8</text>
+<text x="80" y="380" font-size="26" font-weight="800">Open</text>
+<text x="80" y="414" font-size="17">The OS launches Flipleaf with a file path.</text>
+<text x="80" y="438" font-size="17">Native shell: Tauri 2 + the system web engine.</text>
+<rect x="80" y="458" width="362" height="36" rx="8" fill="#e9f1ec"/>
+<text x="94" y="481" font-size="15" class="m">$ flipleaf ~/Documents/contract.pdf</text>
+<g><rect x="796" y="350" width="308" height="118" rx="10" fill="#ffffff" stroke="#d9e4dd"/><circle cx="816" cy="368" r="5" fill="#d6453d"/><circle cx="832" cy="368" r="5" fill="#e8b23a"/><circle cx="848" cy="368" r="5" fill="#2bb85f"/><text x="816" y="412" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#178a45">$</text><text x="832" y="412" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">flipleaf contract.pdf</text><text x="816" y="440" font-size="14" class="mut" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">Tauri 2 · Rust · WebView</text></g>
+</g>
+<g class="a step s1">
+<text x="80" y="344" font-size="14" font-weight="700" style="fill:#178a45">Step 2 / 8</text>
+<text x="80" y="380" font-size="26" font-weight="800">Allow-list</text>
+<text x="80" y="414" font-size="17">Rust allow-lists that one path and hands the</text>
+<text x="80" y="438" font-size="17">UI only its bytes. Anything else is refused.</text>
+<rect x="80" y="458" width="314" height="36" rx="8" fill="#e9f1ec"/>
+<text x="94" y="481" font-size="15" class="m">read(~/.ssh/id_rsa)  →  denied</text>
+<g><g class=""><rect x="792" y="346" width="316" height="38" rx="8" fill="#ffffff" stroke="#d9e4dd"/><text x="806" y="371" font-size="16" font-weight="800" style="fill:#178a45">✓</text><text x="830" y="371" font-size="14" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">contract.pdf</text><text x="1094" y="371" font-size="13" font-weight="700" text-anchor="end" style="fill:#178a45">allowed</text></g><g class="a sh"><rect x="792" y="392" width="316" height="38" rx="8" fill="#ffffff" stroke="#d9e4dd"/><text x="806" y="417" font-size="16" font-weight="800" style="fill:#d6453d">✕</text><text x="830" y="417" font-size="14" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">~/.ssh/id_rsa</text><text x="1094" y="417" font-size="13" font-weight="700" text-anchor="end" style="fill:#d6453d">denied</text></g><g class=""><rect x="792" y="438" width="316" height="38" rx="8" fill="#ffffff" stroke="#d9e4dd"/><text x="806" y="463" font-size="16" font-weight="800" style="fill:#d6453d">✕</text><text x="830" y="463" font-size="14" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">/etc/passwd</text><text x="1094" y="463" font-size="13" font-weight="700" text-anchor="end" style="fill:#d6453d">denied</text></g></g>
+</g>
+<g class="a step s2">
+<text x="80" y="344" font-size="14" font-weight="700" style="fill:#178a45">Step 3 / 8</text>
+<text x="80" y="380" font-size="26" font-weight="800">Parse</text>
+<text x="80" y="414" font-size="17">PDF.js parses the document in a Web Worker,</text>
+<text x="80" y="438" font-size="17">so the interface never freezes.</text>
+<rect x="80" y="458" width="324" height="36" rx="8" fill="#e9f1ec"/>
+<text x="94" y="481" font-size="15" class="m">%PDF-1.7 · Catalog · Pages (48)</text>
+<g><text x="802" y="362" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#178a45">25</text><text x="842" y="362" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#178a45">50</text><text x="882" y="362" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#178a45">44</text><text x="922" y="362" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#178a45">46</text><text x="962" y="362" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#178a45">2D</text><text x="1002" y="362" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#178a45">31</text><text x="1042" y="362" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#178a45">2E</text><text x="1082" y="362" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#178a45">37</text><text x="802" y="392" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#55635b">0A</text><text x="842" y="392" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#55635b">25</text><text x="882" y="392" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#55635b">E2</text><text x="922" y="392" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#55635b">E3</text><text x="962" y="392" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#55635b">CF</text><text x="1002" y="392" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#55635b">D3</text><text x="1042" y="392" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#55635b">0A</text><text x="1082" y="392" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#55635b">31</text><text x="802" y="422" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#55635b">20</text><text x="842" y="422" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#55635b">30</text><text x="882" y="422" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#55635b">20</text><text x="922" y="422" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#55635b">6F</text><text x="962" y="422" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#55635b">62</text><text x="1002" y="422" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#55635b">6A</text><text x="1042" y="422" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#55635b">0A</text><text x="1082" y="422" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#55635b">3C</text><text x="802" y="452" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#55635b">3C</text><text x="842" y="452" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#55635b">2F</text><text x="882" y="452" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#55635b">54</text><text x="922" y="452" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#55635b">79</text><text x="962" y="452" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#55635b">70</text><text x="1002" y="452" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#55635b">65</text><text x="1042" y="452" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#55635b">2F</text><text x="1082" y="452" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#55635b">43</text><text x="802" y="476" font-size="13" class="mut">Web Worker · PDF.js</text></g>
+</g>
+<g class="a step s3">
+<text x="80" y="344" font-size="14" font-weight="700" style="fill:#178a45">Step 4 / 8</text>
+<text x="80" y="380" font-size="26" font-weight="800">Render</text>
+<text x="80" y="414" font-size="17">An IntersectionObserver paints only the pages</text>
+<text x="80" y="438" font-size="17">near the viewport. The rest stay empty frames.</text>
+<rect x="80" y="458" width="228" height="36" rx="8" fill="#e9f1ec"/>
+<text x="94" y="481" font-size="15" class="m">3 of 48 pages painted</text>
+<g><clipPath id="vc140368294049152"><rect x="782" y="328" width="336" height="162"/></clipPath><g clip-path="url(#vc140368294049152)"><g class="a sc"><rect x="914.0" y="334" width="72" height="52" rx="4" fill="none" stroke="#d9e4dd" stroke-dasharray="4 4"/><rect x="914.0" y="394" width="72" height="52" rx="4" fill="none" stroke="#d9e4dd" stroke-dasharray="4 4"/><rect x="914.0" y="454" width="72" height="52" rx="4" fill="#ffffff" stroke="#0c1410" stroke-dasharray="0"/><rect x="924.0" y="466" width="52" height="4" rx="2" fill="#55635b"/><rect x="924.0" y="477" width="40" height="4" rx="2" fill="#55635b"/><rect x="924.0" y="488" width="46" height="4" rx="2" fill="#55635b"/><rect x="914.0" y="514" width="72" height="52" rx="4" fill="#ffffff" stroke="#0c1410" stroke-dasharray="0"/><rect x="924.0" y="526" width="52" height="4" rx="2" fill="#55635b"/><rect x="924.0" y="537" width="40" height="4" rx="2" fill="#55635b"/><rect x="924.0" y="548" width="46" height="4" rx="2" fill="#55635b"/><rect x="914.0" y="574" width="72" height="52" rx="4" fill="#ffffff" stroke="#0c1410" stroke-dasharray="0"/><rect x="924.0" y="586" width="52" height="4" rx="2" fill="#55635b"/><rect x="924.0" y="597" width="40" height="4" rx="2" fill="#55635b"/><rect x="924.0" y="608" width="46" height="4" rx="2" fill="#55635b"/><rect x="914.0" y="634" width="72" height="52" rx="4" fill="none" stroke="#d9e4dd" stroke-dasharray="4 4"/><rect x="914.0" y="694" width="72" height="52" rx="4" fill="none" stroke="#d9e4dd" stroke-dasharray="4 4"/><rect x="914.0" y="754" width="72" height="52" rx="4" fill="none" stroke="#d9e4dd" stroke-dasharray="4 4"/></g></g><rect x="900.0" y="372" width="100" height="74" rx="6" fill="none" stroke="#2bb85f" stroke-width="2.5"/><text x="1104" y="360" font-size="34" font-weight="800" text-anchor="end" style="fill:#178a45">3</text><text x="1104" y="380" font-size="13" text-anchor="end" class="mut">/ 48</text></g>
+</g>
+<g class="a step s4">
+<text x="80" y="344" font-size="14" font-weight="700" style="fill:#178a45">Step 5 / 8</text>
+<text x="80" y="380" font-size="26" font-weight="800">Search</text>
+<text x="80" y="414" font-size="17">A text layer over each canvas gives selection,</text>
+<text x="80" y="438" font-size="17">accessibility and diacritic-insensitive search.</text>
+<rect x="80" y="458" width="208" height="36" rx="8" fill="#e9f1ec"/>
+<text x="94" y="481" font-size="15" class="m">"patra"  →  "Πάτρα"</text>
+<g><rect x="796" y="346" width="308" height="40" rx="20" fill="#ffffff" stroke="#d9e4dd"/><text x="816" y="371" font-size="14" class="mut">Search</text><text x="922" y="371" font-size="15" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">patra</text><text x="802" y="436" font-size="17">Signed in</text><g class="a hl"><rect x="802" y="446" width="74" height="30" rx="5" fill="#178a45"/></g><text x="810" y="467" font-size="17" font-weight="700">Patra</text><text x="884" y="467" font-size="17">today.</text></g>
+</g>
+<g class="a step s5">
+<text x="80" y="344" font-size="14" font-weight="700" style="fill:#178a45">Step 6 / 8</text>
+<text x="80" y="380" font-size="26" font-weight="800">Edit</text>
+<text x="80" y="414" font-size="17">PDFium in WebAssembly changes the page content</text>
+<text x="80" y="438" font-size="17">itself, then hot-swaps the document in the viewer.</text>
+<rect x="80" y="458" width="304" height="36" rx="8" fill="#e9f1ec"/>
+<text x="94" y="481" font-size="15" class="m">FPDFText_SetText(obj, "2026")</text>
+<g><text x="802" y="380" font-size="15" class="mut">Valid until</text><text x="802" y="424" font-size="34" font-weight="800">31/12/</text><g class="a y5"><text x="910" y="424" font-size="34" font-weight="800" class="mut">2025</text></g><g class="a y6"><text x="910" y="424" font-size="34" font-weight="800" style="fill:#178a45">2026</text></g><text x="802" y="464" font-size="13" class="mut" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">SaveAsCopy → hot-swap ✓</text></g>
+</g>
+<g class="a step s6">
+<text x="80" y="344" font-size="14" font-weight="700" style="fill:#178a45">Step 7 / 8</text>
+<text x="80" y="380" font-size="26" font-weight="800">Redact</text>
+<text x="80" y="414" font-size="17">True redaction removes the glyphs from the</text>
+<text x="80" y="438" font-size="17">content stream. Then AES-256 encryption.</text>
+<rect x="80" y="458" width="343" height="36" rx="8" fill="#e9f1ec"/>
+<text x="94" y="481" font-size="15" class="m">EPDFText_RedactInRect(page, rect)</text>
+<g><text x="802" y="376" font-size="15" class="mut">Tax ID</text><text x="802" y="414" font-size="28" font-weight="700" style="font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace">123456789</text><rect class="a rb" x="798" y="388" width="170" height="36" rx="3" fill="#000"/><rect x="802" y="444" width="120" height="34" rx="8" fill="#0c1410"/><text x="862" y="466" font-size="14" font-weight="700" text-anchor="middle" style="fill:#ffffff">AES-256</text></g>
+</g>
+<g class="a step s7">
+<text x="80" y="344" font-size="14" font-weight="700" style="fill:#178a45">Step 8 / 8</text>
+<text x="80" y="380" font-size="26" font-weight="800">Save</text>
+<text x="80" y="414" font-size="17">The bytes go back over IPC. Rust writes only</text>
+<text x="80" y="438" font-size="17">to allow-listed paths. Nothing left the device.</text>
+<rect x="80" y="458" width="256" height="36" rx="8" fill="#e9f1ec"/>
+<text x="94" y="481" font-size="15" class="m">UI → IPC → Rust → disk ✓</text>
+<g><rect x="792.0" y="356" width="71.5" height="44" rx="8" fill="#2bb85f"/><text x="827.8" y="383" font-size="14" font-weight="700" text-anchor="middle" style="fill:#ffffff">UI</text><rect x="873.5" y="356" width="71.5" height="44" rx="8" fill="#2bb85f"/><text x="909.2" y="383" font-size="14" font-weight="700" text-anchor="middle" style="fill:#ffffff">IPC</text><rect x="955.0" y="356" width="71.5" height="44" rx="8" fill="#2bb85f"/><text x="990.8" y="383" font-size="14" font-weight="700" text-anchor="middle" style="fill:#ffffff">Rust</text><rect x="1036.5" y="356" width="71.5" height="44" rx="8" fill="#2bb85f"/><text x="1072.2" y="383" font-size="14" font-weight="700" text-anchor="middle" style="fill:#ffffff">disk</text><text x="792" y="440" font-size="15" font-weight="700" style="fill:#178a45">✓ Saved · 0 B sent</text><line x1="792" y1="468" x2="1048" y2="468" stroke="#d9e4dd" stroke-width="2" stroke-dasharray="5 5"/><text x="920.0" y="474" font-size="20" font-weight="800" text-anchor="middle" style="fill:#d6453d">×</text><text x="1108" y="473" font-size="13" text-anchor="end" class="mut">web</text></g>
+</g>
+</g></svg>
