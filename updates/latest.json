@@ -1,0 +1,39 @@
+{
+  "version": "1.17.16",
+  "notes": "### What's new\n\u0395\u03ba\u03c4\u03cd\u03c0\u03c9\u03c3\u03b7: \u03c4\u03bf \u03bc\u03ad\u03b3\u03b5\u03b8\u03bf\u03c2 \u03b5\u03c0\u03b1\u03bd\u03ae\u03bb\u03b8\u03b5 \u03cc\u03c0\u03c9\u03c2 \u03c0\u03c1\u03b9\u03bd (\u03c0\u03b5\u03c1\u03b9\u03b8\u03ce\u03c1\u03b9\u03bf 6 mm), \u03ba\u03b1\u03b9 \u03b7 \u03c3\u03b5\u03bb\u03af\u03b4\u03b1 \u03bc\u03ad\u03bd\u03b5\u03b9 \u03b1\u03ba\u03c1\u03b9\u03b2\u03ce\u03c2 \u03c3\u03c4\u03bf \u03ba\u03ad\u03bd\u03c4\u03c1\u03bf \u03c4\u03bf\u03c5 \u03c7\u03b1\u03c1\u03c4\u03b9\u03bf\u03cd.\n\n### Downloads\n\n| | |\n|:--|:--|\n| **Windows** 10 / 11 | [`Flipleaf-1.17.16-Windows.exe`](https://github.com/vasileiostripolidis/flipleaf/releases/download/v1.17.16/Flipleaf-1.17.16-Windows.exe) |\n| **macOS** 11+ (Apple silicon & Intel) | [`Flipleaf-1.17.16-macOS.dmg`](https://github.com/vasileiostripolidis/flipleaf/releases/download/v1.17.16/Flipleaf-1.17.16-macOS.dmg) |\n| **Linux** (any distribution) | [`Flipleaf-1.17.16-Linux.AppImage`](https://github.com/vasileiostripolidis/flipleaf/releases/download/v1.17.16/Flipleaf-1.17.16-Linux.AppImage) |\n| **Web** | [Open in your browser](https://vasileiostripolidis.github.io/flipleaf/) |\n\n> [!NOTE]\n> Already installed? Flipleaf updates itself: *Help \u2192 Check for updates\u2026*\n>\n> First install: builds are not code-signed yet. **Windows:** *More info \u2192 Run anyway*. **macOS:** right-click the app \u2192 *Open*.\n\nOffline \u00b7 no telemetry \u00b7 [Privacy](https://github.com/vasileiostripolidis/flipleaf/blob/main/legal/PRIVACY.md) \u00b7 [License](https://github.com/vasileiostripolidis/flipleaf/blob/main/legal/EULA.md)",
+  "pub_date": "2026-12-16T08:47:26Z",
+  "platforms": {
+    "windows-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSK1pmS1FmeUVYN1dYZCs4YzhqYWpyaEUrUERJNVJTTTZKbVQwdEtKOGt1Y1FHUnhFQjk1bmIxb2s1bFYwNW5LVW5Ta3lXNkJzM080ME5Wdnp1d3R2cUNobVIzTFRuSFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDEwNzY2CWZpbGU6RmxpcGxlYWZfMS4xNy4xNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xNy4xNgpKNzN4cnh1eXZ6dWZlcGZLYmNXcDVWeWV1am51RkZ4TWQ1ZEVJZGp6V1hUSkt4QVlvekxqQnM0VEJLa3d3aFduQnJLSWhRMXdxYmo2NWpleU12STJEQT09Cg==",
+      "url": "https://github.com/vasileiostripolidis/flipleaf/releases/download/v1.17.16/Flipleaf-1.17.16-Windows.exe"
+    },
+    "windows-x86_64-nsis": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSK1pmS1FmeUVYN1dYZCs4YzhqYWpyaEUrUERJNVJTTTZKbVQwdEtKOGt1Y1FHUnhFQjk1bmIxb2s1bFYwNW5LVW5Ta3lXNkJzM080ME5Wdnp1d3R2cUNobVIzTFRuSFFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDEwNzY2CWZpbGU6RmxpcGxlYWZfMS4xNy4xNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4xNy4xNgpKNzN4cnh1eXZ6dWZlcGZLYmNXcDVWeWV1am51RkZ4TWQ1ZEVJZGp6V1hUSkt4QVlvekxqQnM0VEJLa3d3aFduQnJLSWhRMXdxYmo2NWpleU12STJEQT09Cg==",
+      "url": "https://github.com/vasileiostripolidis/flipleaf/releases/download/v1.17.16/Flipleaf-1.17.16-Windows.exe"
+    },
+    "darwin-aarch64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSK1pmS1FmeUVYN1ptdGJqSHo5ZVNrWXF3ckdZRllDZE4xalVaSGZiZVRCZ1VtQzcyZllwT0QwU21kQmNyMVFQbFZnbVZkbXlmUkwwUzltM2RtdEpsWG5FUmRraXY4bncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDEwODI4CWZpbGU6RmxpcGxlYWYuYXBwLnRhci5negl2ZXJzaW9uOjEuMTcuMTYKQ21BdktMY29FY3ZGZE5ac0d4cWZ1clAxaUE3K2JTZTFWMzVKMnpmbURELzdJYk80TENZVUp3ZDVCMFJFTWltZU96OWprUWQwWGhROUhDeWNKVjY3QlE9PQo=",
+      "url": "https://vasileiostripolidis.github.io/flipleaf/updates/Flipleaf-macOS.app.tar.gz"
+    },
+    "darwin-aarch64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSK1pmS1FmeUVYN1ptdGJqSHo5ZVNrWXF3ckdZRllDZE4xalVaSGZiZVRCZ1VtQzcyZllwT0QwU21kQmNyMVFQbFZnbVZkbXlmUkwwUzltM2RtdEpsWG5FUmRraXY4bncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDEwODI4CWZpbGU6RmxpcGxlYWYuYXBwLnRhci5negl2ZXJzaW9uOjEuMTcuMTYKQ21BdktMY29FY3ZGZE5ac0d4cWZ1clAxaUE3K2JTZTFWMzVKMnpmbURELzdJYk80TENZVUp3ZDVCMFJFTWltZU96OWprUWQwWGhROUhDeWNKVjY3QlE9PQo=",
+      "url": "https://vasileiostripolidis.github.io/flipleaf/updates/Flipleaf-macOS.app.tar.gz"
+    },
+    "darwin-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSK1pmS1FmeUVYN1ptdGJqSHo5ZVNrWXF3ckdZRllDZE4xalVaSGZiZVRCZ1VtQzcyZllwT0QwU21kQmNyMVFQbFZnbVZkbXlmUkwwUzltM2RtdEpsWG5FUmRraXY4bncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDEwODI4CWZpbGU6RmxpcGxlYWYuYXBwLnRhci5negl2ZXJzaW9uOjEuMTcuMTYKQ21BdktMY29FY3ZGZE5ac0d4cWZ1clAxaUE3K2JTZTFWMzVKMnpmbURELzdJYk80TENZVUp3ZDVCMFJFTWltZU96OWprUWQwWGhROUhDeWNKVjY3QlE9PQo=",
+      "url": "https://vasileiostripolidis.github.io/flipleaf/updates/Flipleaf-macOS.app.tar.gz"
+    },
+    "darwin-x86_64-app": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSK1pmS1FmeUVYN1ptdGJqSHo5ZVNrWXF3ckdZRllDZE4xalVaSGZiZVRCZ1VtQzcyZllwT0QwU21kQmNyMVFQbFZnbVZkbXlmUkwwUzltM2RtdEpsWG5FUmRraXY4bncwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDEwODI4CWZpbGU6RmxpcGxlYWYuYXBwLnRhci5negl2ZXJzaW9uOjEuMTcuMTYKQ21BdktMY29FY3ZGZE5ac0d4cWZ1clAxaUE3K2JTZTFWMzVKMnpmbURELzdJYk80TENZVUp3ZDVCMFJFTWltZU96OWprUWQwWGhROUhDeWNKVjY3QlE9PQo=",
+      "url": "https://vasileiostripolidis.github.io/flipleaf/updates/Flipleaf-macOS.app.tar.gz"
+    },
+    "linux-x86_64": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSK1pmS1FmeUVYN2JjM0Z5c2tlTmNaWlpPMk1xdUhPRGZ4UUpNYnhmWnhCMXVjY09YS0ZtMzIxOEZ5ZFQvVEExQ1lHZkhoNTFBK3ZDaFJIU0FLTHNjUUhmWFFjV3lNY2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDEwNzQ0CWZpbGU6RmxpcGxlYWZfMS4xNy4xNl9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjEuMTcuMTYKZ3B0aUVsZjVZclVyMUR6NTg5SEsvNjZuU0xUYnZpdTg1ZHVPTElTSTR6N1pyZVBsc0tFVXlGZ2I1U1htVWlsVGtDNHBlU01RVXd6ZWZkZ3diN1hwQ0E9PQo=",
+      "url": "https://github.com/vasileiostripolidis/flipleaf/releases/download/v1.17.16/Flipleaf-1.17.16-Linux.AppImage"
+    },
+    "linux-x86_64-appimage": {
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSK1pmS1FmeUVYN2JjM0Z5c2tlTmNaWlpPMk1xdUhPRGZ4UUpNYnhmWnhCMXVjY09YS0ZtMzIxOEZ5ZFQvVEExQ1lHZkhoNTFBK3ZDaFJIU0FLTHNjUUhmWFFjV3lNY2dBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDEwNzQ0CWZpbGU6RmxpcGxlYWZfMS4xNy4xNl9hbWQ2NC5BcHBJbWFnZQl2ZXJzaW9uOjEuMTcuMTYKZ3B0aUVsZjVZclVyMUR6NTg5SEsvNjZuU0xUYnZpdTg1ZHVPTElTSTR6N1pyZVBsc0tFVXlGZ2I1U1htVWlsVGtDNHBlU01RVXd6ZWZkZ3diN1hwQ0E9PQo=",
+      "url": "https://github.com/vasileiostripolidis/flipleaf/releases/download/v1.17.16/Flipleaf-1.17.16-Linux.AppImage"
+    }
+  }
+}
