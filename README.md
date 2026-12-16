@@ -1,7 +1,9 @@
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/banner-dark.png">
-  <img src="./.github/assets/banner-light.png" alt="Flipleaf — the light, private PDF editor for every desktop" width="100%">
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/hero-dark.png">
+  <img src="./.github/assets/hero-light.png" alt="Flipleaf: the light, private PDF editor for every desktop. Windows, macOS, Linux and web." width="100%">
 </picture>
+
+<br>
 
 <p align="center">
   <a href="https://github.com/vasileiostripolidis/flipleaf/releases/latest"><img src="./.github/assets/btn-windows.png" height="52" alt="Download for Windows"></a>&nbsp;
@@ -20,130 +22,64 @@
 </p>
 
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/stack-dark.png">
-    <img src="./.github/assets/stack-light.png" height="34" alt="Tauri 2 · Rust · PDF.js · PDFium WASM · Free · All rights reserved">
-  </picture>
+  <a href="#overview">Overview</a> &nbsp;·&nbsp;
+  <a href="#features">Features</a> &nbsp;·&nbsp;
+  <a href="#architecture">Architecture</a> &nbsp;·&nbsp;
+  <a href="#tech-stack">Tech stack</a> &nbsp;·&nbsp;
+  <a href="#install">Install</a> &nbsp;·&nbsp;
+  <a href="#faq">FAQ</a> &nbsp;·&nbsp;
+  <a href="#-ελληνικά">Ελληνικά</a>
 </p>
-
-<p align="center">
-  <a href="#overview"><b>Overview</b></a> &nbsp;·&nbsp;
-  <a href="#features"><b>Features</b></a> &nbsp;·&nbsp;
-  <a href="#architecture"><b>Architecture</b></a> &nbsp;·&nbsp;
-  <a href="#tech-stack"><b>Tech stack</b></a> &nbsp;·&nbsp;
-  <a href="#install"><b>Install</b></a> &nbsp;·&nbsp;
-  <a href="#faq"><b>FAQ</b></a> &nbsp;·&nbsp;
-  <a href="#-ελληνικά"><b>Ελληνικά</b></a>
-</p>
-
-<br>
-
-<p align="center"><img src="./.github/assets/showcase.png" width="92%" alt="Flipleaf in dark mode"></p>
 
 <br>
 
 ## Overview
 
-Flipleaf is a cross-platform PDF reader and editor: a small native shell (**Tauri 2 / Rust**) wrapped around a web core. Mozilla's **PDF.js** renders the documents and Google's **PDFium**, compiled to WebAssembly, handles editing.
+Flipleaf is a cross-platform PDF reader and editor: a small native shell (**Tauri 2 / Rust**) wrapped around a web core. Mozilla's **PDF.js** renders the documents and Google's **PDFium**, compiled to WebAssembly, handles editing. It installs in seconds, starts instantly and works fully offline.
 
-> It installs in seconds, starts instantly and never sends anything over the network.
-
-<table>
-<tr>
-<td align="center" width="20%"><h2>~6 MB</h2><b>installer</b></td>
-<td align="center" width="20%"><h2>0</h2><b>telemetry</b></td>
-<td align="center" width="20%"><h2>25</h2><b>document tools</b></td>
-<td align="center" width="20%"><h2>4</h2><b>targets</b></td>
-<td align="center" width="20%"><h2>2</h2><b>languages</b></td>
-</tr>
-<tr>
-<td align="center" valign="top"><sub>Uses the OS web engine (WebView2 / WebKit) instead of bundling Chromium</sub></td>
-<td align="center" valign="top"><sub>Strict CSP, scoped file I/O through explicit IPC commands; the only request is an optional, signed update check</sub></td>
-<td align="center" valign="top"><sub>Organize, convert, forms, encryption, redaction, compare</sub></td>
-<td align="center" valign="top"><sub>Windows · macOS (Apple silicon + Intel) · Linux · installable PWA</sub></td>
-<td align="center" valign="top"><sub>English and Greek, across the UI, installers and license</sub></td>
-</tr>
-</table>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/stats-dark.png">
+  <img src="./.github/assets/stats-light.png" width="100%" alt="~6 MB installer (system web engine, no bundled Chromium) · 0 telemetry · 25 document tools · 4 targets: Windows, macOS, Linux, PWA · 2 languages: English and Greek">
+</picture>
 
 <br>
 
 ## Features
 
-<table>
-<tr>
-<td width="33%" valign="top">
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="./.github/assets/features-dark.png">
+  <img src="./.github/assets/features-light.png" width="100%" alt="Read, Edit, Sign, Organize, Convert, Protect">
+</picture>
 
-### Read
-- Virtualized rendering, **book** and **continuous** layouts
-- Thumbnails and outline
-- **Diacritic-insensitive** search
-- Presentation mode and read-aloud
-- **Light / dark** themes that follow the system or switch with one click
-- English and Greek, from *View → Language*
-- Automatic, **signed** updates
+<details>
+<summary><b>Full feature list</b></summary>
+<br>
 
-</td>
-<td width="33%" valign="top">
+| | |
+|:--|:--|
+| **Read** | Virtualized rendering, book and continuous layouts · thumbnails and outline · diacritic-insensitive search · presentation mode and read-aloud · light / dark themes that follow the system · English and Greek from *View → Language* |
+| **Edit** | Retype existing text (font, size, style, color) · move, resize, replace and delete images · add text, images and signatures straight into the page content |
+| **Sign** | Type your name in 4 script styles · draw · import a photo of your real signature with automatic background removal · generate variations · keep 12 signatures and place them with one click |
+| **Organize** | Reorder, rotate, delete and insert pages · combine files in any order · split, extract, crop · headers, footers, page numbers, watermarks and Bates numbering |
+| **Convert** | Images → PDF · PDF → Word (.docx), PNG / JPEG, plain text · shrink files with three compression levels |
+| **Protect** | AES-256 encryption with permissions · true redaction that removes the content itself · sanitizing of metadata and attachments |
 
-### Edit
-- **Retype existing text**: change font, size, style and color
-- **Move, resize, replace and delete** images
-- Add text, images and signatures **straight into the page content**
+</details>
 
-</td>
-<td width="33%" valign="top">
-
-### Sign
-- **Type** your name in 4 script styles
-- **Draw** a signature
-- **Import a photo** of your real signature, with automatic background removal
-- **Generate** variations
-- Keep **12 signatures** and place them with one click
-
-</td>
-</tr>
-<tr>
-<td valign="top">
-
-### Organize
-- Reorder, rotate, delete and insert pages
-- **Combine** files in the order you choose
-- Split, extract, crop
-- Headers, footers, page numbers, watermarks and **Bates numbering**
-
-</td>
-<td valign="top">
-
-### Convert
-- **Images → PDF**
-- **PDF → Word** (.docx), PNG / JPEG, plain text
-- **Shrink** files with three compression levels
-
-</td>
-<td valign="top">
-
-### Protect
-- **AES-256** encryption with permissions
-- **True redaction** that removes the content itself
-- Sanitizing of metadata and attachments
-
-</td>
-</tr>
-</table>
+<br>
 
 <table>
 <tr>
-<td width="50%"><img src="./.github/assets/edit.png" alt="Content editing"></td>
-<td width="50%"><img src="./.github/assets/signature.png" alt="Signature studio"></td>
+<td width="33%"><img src="./.github/assets/edit.png" alt="Content editing"></td>
+<td width="33%"><img src="./.github/assets/signature.png" alt="Signature studio"></td>
+<td width="33%"><img src="./.github/assets/tools.png" alt="All tools"></td>
 </tr>
 <tr>
-<td align="center"><sub><b>Edit PDF</b>: change the content itself, not just annotate it</sub></td>
-<td align="center"><sub><b>Signature studio</b>: type, draw, import or generate</sub></td>
+<td align="center"><sub><b>Edit PDF</b></sub></td>
+<td align="center"><sub><b>Signature studio</b></sub></td>
+<td align="center"><sub><b>All tools</b></sub></td>
 </tr>
 </table>
-
-<p align="center"><img src="./.github/assets/tools.png" width="80%" alt="All tools"></p>
-<p align="center"><sub><b>All tools</b>: 25 document tools in one place</sub></p>
 
 <br>
 
@@ -161,8 +97,8 @@ Flipleaf is a cross-platform PDF reader and editor: a small native shell (**Taur
   <img src="./.github/assets/architecture-light.png" width="100%" alt="Architecture: web core (app.js, PDF.js, PDFium WASM, tools) talks over IPC to the Rust shell, which only touches allow-listed files">
 </picture>
 
-<details open>
-<summary><b>Data flow</b></summary>
+<details>
+<summary><b>Data flow, step by step</b></summary>
 <br>
 
 | # | Stage | What happens |
@@ -232,7 +168,8 @@ The same `src/` folder is deployed to GitHub Pages as an installable PWA. `platf
 > [!NOTE]
 > Builds are not code-signed yet, which is why the system asks once. Flipleaf registers as a handler for `.pdf`.
 
-**Updates.** Once a month (on the first launch of each month) Flipleaf checks for a new version and, if there is one, asks before installing. *Help → Check for updates…* checks any time. One click downloads, verifies and installs the signed update, then restarts. Turn automatic checks off in the Help menu. Settings and signatures are kept.
+> [!TIP]
+> **Updates.** On the first launch of each month Flipleaf checks for a new version and asks before installing. *Help → Check for updates…* checks any time, and the Help menu turns automatic checks off. One click downloads, verifies and installs the signed update, then restarts. Settings and signatures are kept.
 
 <br>
 
@@ -300,8 +237,6 @@ They are image-based *simple electronic signatures* under eIDAS, not certificate
 | **Security** | [SECURITY.md](.github/SECURITY.md) |
 | **Third parties** | PDF.js (Apache-2.0), PDFium (BSD-3-Clause), EmbedPDF build (MIT), Tauri & Rust crates (MIT/Apache-2.0), Lucide (ISC), fonts (OFL-1.1) · [THIRD-PARTY-NOTICES.txt](legal/THIRD-PARTY-NOTICES.txt) |
 
-© Vasileios Tripolidis. The application, its code, name and logo are the property of the author (EULA §2–3).
-
 <br>
 
 ## 🇬🇷 Ελληνικά
@@ -328,4 +263,4 @@ They are image-based *simple electronic signatures* under eIDAS, not certificate
 
 <br>
 
-<p align="center"><sub>© 2026 Vasileios Tripolidis</sub></p>
+<p align="center"><sub>© 2026 Vasileios Tripolidis · The application, its code, name and logo are the property of the author (EULA §2–3).</sub></p>
